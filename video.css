@@ -11,6 +11,7 @@ nav{
 }
 .Devspace h3{
    display: flex;
+   margin-left: 20px;
 }
 .jack{
     color: white;
@@ -22,11 +23,9 @@ nav{
     padding-left: 10px;
     text-decoration: none
 }
-.john input[type="button"]{
-    background-color: rgb(54, 242, 255);
-    color: white;
-    padding: 10px;
-    bordder-radius: 5px;
+nav button{
+    background-color: aquamarine;
+    border-radius: 20px;
 }
 .me{
     background-color: blue;
@@ -47,3 +46,140 @@ nav{
     padding: 10px;
     margin-top: auto;
 }
+.you{
+    background-color: rgb(182, 185, 187);
+    color: rgb(128, 128, 128);
+    padding: 40px;
+    text-align: center;
+}
+.us{
+    background-color: rgb(255, 255, 255);
+    color: rgb(128, 128, 128);
+    padding: 70px;
+    text-align: center;
+}
+.us h1{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    text-align: center;
+}
+.pls{
+   background-color: rgb(255, 255, 255);
+   display: flex;
+   padding: 50px;
+   gap: 15px;
+   text-align: center;
+}
+.pls div{
+   box-shadow: rgba(0, 0, 0, 0.04) 0px 0px 0px 1px;
+}
+.pls h4{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+}
+.pls p{
+    color: rgb(61, 61, 61);
+    font-size: 16px;
+}
+.the{
+    background-color: rgba(11, 138, 241, 0.945);
+    color: rgb(128, 128, 128);
+    padding: 70px;
+    text-align: center;
+}
+.the h1{
+    color: rgb(182, 182, 182);
+    font-size: 16px;
+    text-align: center;
+}
+
+.the h5{
+    color: rgb(197, 197, 197);
+    font-size: 20px;
+    text-align: center;
+}
+.dls{
+   background-color: rgba(11, 138, 241, 0.945);
+   display: flex;
+   padding: 50px;
+   gap: 15px;
+   text-align: center;
+}
+.dls div{
+   box-shadow: rgba(0, 0, 0, 0.233) 0px 0px 0px 1px;
+   background-color: white;
+   padding: 20px;
+}   
+.dls button{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    margin-top: auto;
+}
+.pure{
+    background-color: rgb(196, 196, 196);
+    color: rgb(128, 128, 128);
+    padding: 15px;
+    display: flex;
+    gap: 450px;
+    text-align: center;
+}
+.pur h4{
+    background-color:  rgb(196, 196, 196);
+    color: rgb(100, 100, 100);
+    padding: 70px;
+    text-align: center;
+}
+.pure h5{
+    color: rgb(155, 155, 155);
+    font-size: 20px;
+    text-align: center;
+}
+.pure div{
+   box-shadow: rgba(0, 0, 0, 0.233) 0px 0px 0px 1px;
+   background-color: white;
+}
+.pure p{
+    color: rgb(0, 131, 192);
+    font-size: 16px;
+}
+.you{
+    background-color: rgb(182, 185, 187);
+    color: rgb(0, 0, 0);
+    padding: 40px;
+    text-align: center;
+}
+.you h1{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    text-align: center;
+}
+.you h6{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+}
+.you h5{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+} 
+.yo{
+    background-color: white;
+    text-align: center;
+    font-size: 30px;
+}
+.yo button{
+    background-color: white;
+    color:rgba(63, 63, 63, 0.767) ;
+    padding: 10px;
+    box-shadow: rgba(95, 95, 95, 0.288) 0px 0px 0px 1px;
+}
+.four{
+    background-color: rgb(0, 132, 255);
+    color: rgb(255, 255, 255);
+    justify-content: space-between;
+    padding: 10px;
+    margin-top: auto;
+} 
